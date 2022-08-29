@@ -1,4 +1,4 @@
-Ether Observer는 Transaction의 처리를 위해 Block의 구독을 관리하며 Transaction Service를 이용해 데이터를 처리합니다.
+> Ether Observer는 Transaction의 처리를 위해 Block의 구독을 관리하며 Transaction Service를 이용해 데이터를 처리합니다.
 
 ```java
   public void postConstruct() // 해당 객체의 Bean이 생성 된 직후 실행됩니다. startObserver를 호출합니다.
