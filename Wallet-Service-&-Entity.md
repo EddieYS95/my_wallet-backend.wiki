@@ -1,10 +1,12 @@
 ## Entity
 
+> 빠른 검색을 위해 address를 기준으로 인덱스를 수행합니다.
+
 ```java
   private Long idfWallet; // 지갑의 고유 식별자
   private String address; // 지갑의 주소
   private String privateKey; // Aes방식을 통해 암호화된 Private key
-  private WalletType type; // ETHEREUM
+  private WalletType type; // 지갑의 속성을 의미 ETHEREUM
   private BigDecimal balance; // 지갑의 잔액
 
   private LocalDateTime createAt; // 생성일
@@ -15,6 +17,8 @@
 ```
 
 ## Service
+
+> 각 함수는 Wallet Controller와 1대1 대응됩니다.
 
 ```java
   public Response<WalletDto> create(CreateDto createDto) // 지갑 생성을 호출하는 함수 (POST wallets)
